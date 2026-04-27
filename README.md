@@ -1,26 +1,33 @@
-# hr-analytics-dashboard
-HR analytics project analyzing employee attrition, salary trends, and workforce diversity using Tableau, SQL, and Excel. The project focuses on transforming raw HR data into actionable insights through interactive dashboards and KPIs.
-
-# HR Analytics Dashboard
+# HR Analytics Dashboard (Power BI)
 
 ## Project Overview
-This project focuses on analyzing HR data of 1,400+ employees to identify key trends related to attrition, compensation, tenure, and workforce diversity. The goal is to support data-driven HR decision-making through clear visual insights.
+This project focuses on analyzing HR data of 1,400+ employees to identify key trends related to employee attrition, salary distribution, tenure, and workforce diversity. The objective is to transform raw HR data into actionable insights using interactive Power BI dashboards.
 
 ## Key Highlights
-- Analyzed employee attrition patterns and salary distributions
-- Designed interactive Tableau dashboards for HR KPIs
-- Improved data accuracy through SQL queries and Excel preprocessing
+- Analyzed employee attrition patterns to identify high-risk departments and roles
+- Built an interactive Power BI dashboard to track key HR metrics and workforce trends
+- Performed data cleaning and transformation using SQL and Excel to improve data accuracy
+- Created data models and DAX measures for dynamic KPI calculation
 
 ## KPIs Analyzed
-- Attrition Percentage
+- Attrition Rate (%)
 - Average Salary
-- Tenure Distribution
-- Department-wise Employee Count
+- Employee Tenure Distribution
+- Department-wise Headcount
+- Gender Diversity Ratio
 
 ## Tools & Technologies
-- Tableau Desktop
+- Power BI (Data Modeling, DAX, Visualization)
 - SQL
 - Microsoft Excel
 
+## Dashboard Features
+- Interactive filters (Department, Gender, Experience)
+- Dynamic KPI cards and trend analysis
+- Visual breakdown of attrition by department and demographics
+
 ## Outcome
-The dashboard provides actionable insights to help HR teams understand employee turnover, compensation trends, and workforce composition.
+The dashboard provides actionable insights to help HR teams:
+- Identify factors contributing to employee attrition
+- Analyze compensation trends across departments
+- Improve workforce planning and retention strategies
